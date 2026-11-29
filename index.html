@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#081b29;color:white}
+header{position:fixed;top:0;width:100%;padding:20px 8%;background:#05131d;display:flex;justify-content:space-between;align-items:center;z-index:10}
+.logo{font-size:25px;color:#00e5ff;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:20px}
+nav a:hover{color:#00e5ff}
+section{padding:100px 8%;min-height:80vh}
+.home{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.home h1{font-size:45px;margin:15px 0}
+.home h3{font-size:24px;color:#00e5ff}
+.home p{line-height:1.7;max-width:550px;margin:20px 0}
+span{color:#00e5ff}
+.btn{display:inline-block;background:#00e5ff;color:#081b29;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:15px}
+h2{text-align:center;font-size:35px;margin-bottom:35px}
+.about,.skills,.projects,.contact{background:#102b3c}
+.content{text-align:center;max-width:750px;margin:auto;line-height:1.8}
+.skill-list{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}
+.skill-list div,.project{background:#081b29;padding:25px;border-radius:12px;text-align:center;min-width:130px}
+.project-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.project p{margin-top:12px;line-height:1.6}
+.contact form{max-width:600px;margin:auto;display:grid;gap:15px}
+input,textarea{padding:15px;border:0;border-radius:8px;font-size:16px}
+button{padding:14px;background:#00e5ff;border:0;border-radius:8px;font-weight:bold;cursor:pointer}
+footer{text-align:center;padding:20px;background:#05131d}
+@media(max-width:700px){
+header{padding:18px 5%;flex-direction:column;gap:15px}
+nav a{margin:0 6px;font-size:13px}
+.home{flex-direction:column;text-align:center;padding-top:150px}
+.home h1{font-size:34px}
+section{padding:100px 6%}
+}
+</style>
+</head>
+
+<body>
+<header>
+<div class="logo">MyPortfolio.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="home" id="home">
+<div>
+<h3>Hello, I'm</h3>
+<h1>Bhavya Sree</h1>
+<h3>Web Developer</h3>
+<p>I'm an aspiring developer passionate about creating websites and learning new technologies. Welcome to my personal portfolio!</p>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+<div>
+<h2>Welcome!</h2>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>About <span>Me</span></h2>
+<div class="content">
+<p>I am a student interested in web development and programming. I enjoy building creative projects and improving my technical skills. My goal is to become a skilled developer.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>My <span>Skills</span></h2>
+<div class="skill-list">
+<div>HTML</div><div>CSS</div><div>JavaScript</div>
+<div>Python</div><div>Java</div><div>SQL</div>
+</div>
+</section>
+
+<section class="projects" id="projects">
+<h2>My <span>Projects</span></h2>
+<div class="project-list">
+<div class="project"><h3>Portfolio Website</h3><p>A responsive personal portfolio using HTML, CSS and JavaScript.</p></div>
+<div class="project"><h3>Todo API</h3><p>A task management API built using Python and FastAPI.</p></div>
+<div class="project"><h3>Business Website</h3><p>A website designed to present business services and contact information.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact <span>Me</span></h2>
+<form onsubmit="sendMessage(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 Bhavya Sree | My Portfolio</p>
+</footer>
+
+<script>
+function sendMessage(event){
+event.preventDefault();
+alert("Thank you! Your message has been received.");
+event.target.reset();
+}
+</script>
+</body>
+</html>
